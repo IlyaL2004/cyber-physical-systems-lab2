@@ -1,0 +1,20 @@
+Performance Report for SMS Spam Detection
+
+============================================================
+
+Test set size: 100 messages
+
+
+Technique       Accuracy   Precision  Recall     F1-score  
+-------------------------------------------------------
+zero-shot       0.7200     0.1364     0.2500     0.1765    
+CoT             0.4800     0.0455     0.1667     0.0714    
+few-shot        0.5900     0.1915     0.7500     0.3051    
+CoT+few-shot    0.8600     0.4444     0.6667     0.5333    
+
+
+Conclusion:
+
+The few-shot and CoT techniques show improved precision compared to zero-shot,
+
+demonstrating the value of providing examples and encouraging reasoning.

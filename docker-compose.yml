@@ -1,0 +1,13 @@
+services:
+  llm-service:
+    build: .
+    container_name: ollama_fastapi
+    ports:
+      - "8000:8000"
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    restart: unless-stopped
+
+volumes:
+  ollama_data:
